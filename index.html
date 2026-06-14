@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACC控制台 - 创游世界全能修改工具</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+}
+body {
+    font-family: "Microsoft Yahei", sans-serif;
+    background: #0b0c14;
+    color: #e0e0e0;
+}
+a {
+    color: #4fc3ff;
+    text-decoration: none;
+}
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+/* 头部 */
+header {
+    background: #141726;
+    border-bottom: 1px solid #22273d;
+    padding: 12px 0;
+}
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4fc3ff;
+}
+nav a {
+    margin-left: 20px;
+    font-size: 15px;
+}
+/* 首屏 */
+.hero {
+    padding: 60px 0;
+    text-align: center;
+    background: radial-gradient(circle at top, #1b2240, #0b0c14 70%);
+}
+.hero h1 {
+    font-size: 42px;
+    color: #fff;
+    margin-bottom: 16px;
+}
+.hero p {
+    font-size: 18px;
+    color: #b0b8d4;
+    max-width: 700px;
+    margin: 0 auto;
+}
+/* 功能区 */
+.section {
+    padding: 50px 0;
+}
+.section-title {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #fff;
+}
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+.feature-card {
+    background: #141726;
+    border: 1px solid #22273d;
+    border-radius: 8px;
+    padding: 24px;
+}
+.feature-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #4fc3ff;
+}
+.feature-card p {
+    font-size: 14px;
+    color: #b0b8d4;
+    line-height: 1.6;
+}
+/* 关于 */
+.about {
+    background: #101320;
+}
+.about p {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #b0b8d4;
+}
+/* 联系方式 */
+.contact {
+    text-align: center;
+    background: #141726;
+    padding: 40px 0;
+}
+.contact p {
+    font-size: 18px;
+    color: #b0b8d4;
+}
+.contact .name {
+    font-size: 22px;
+    color: #4fc3ff;
+    font-weight: bold;
+    margin-top: 12px;
+}
+/* 页脚 */
+footer {
+    background: #0b0c14;
+    border-top: 1px solid #22273d;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+    color: #666;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="container header-inner">
+        <div class="logo">ACC控制台</div>
+        <nav>
+            <a href="#features">功能</a>
+            <a href="#about">关于</a>
+            <a href="#contact">联系方式</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>ACC控制台 · 创游世界全能修改工具</h1>
+        <p>纯积木脚本制作，无需外部插件，一键修改游戏核心数据，自由定制你的游戏体验。</p>
+    </div>
+</section>
+
+<section id="features" class="section">
+    <div class="container">
+        <h2 class="section-title">核心功能</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>人物属性修改</h3>
+                <p>移动速度、跳跃高度、飞行模式、血量、玩家名称，全部自由调节。</p>
+            </div>
+            <div class="feature-card">
+                <h3>地图与时间控制</h3>
+                <p>修改地图运行速度、游戏时间流速，快节奏或慢体验随你选。</p>
+            </div>
+            <div class="feature-card">
+                <h3>联机与分数</h3>
+                <p>强制胜利、自定义分数，联机模式也能自由控制游戏结果。</p>
+            </div>
+            <div class="feature-card">
+                <h3>物品全定制</h3>
+                <p>修改物品数值、名称、描述，打造专属道具与装备。</p>
+            </div>
+            <div class="feature-card">
+                <h3>纯脚本实现</h3>
+                <p>100% 创游世界积木脚本搭建，兼容性强，运行稳定。</p>
+            </div>
+            <div class="feature-card">
+                <h3>简单易用</h3>
+                <p>可视化操作界面，无需编程基础，新手也能快速上手。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section about">
+    <div class="container">
+        <h2 class="section-title">关于 ACC 控制台</h2>
+        <p>ACC 控制台是专为「创游世界」打造的内置全能修改工具，由纯积木脚本开发，不依赖任何外部资源，安全、稳定、高效。<br><br>
+        从人物基础属性、地图时间，到联机规则、分数系统、物品数据，几乎所有游戏内数据均可自由调整，让你在创游世界里拥有完全的控制权，随心所欲创作与体验游戏。</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title">联系方式</h2>
+        <p>前往创游世界搜索用户</p>
+        <div class="name">☆权威的小哈基蜂☆</div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        © 2026 ACC 控制台 | 创游世界纯脚本工具
+    </div>
+</footer>
+
+</body>
+</html>
